@@ -2,6 +2,8 @@
 
 > 本测试不具备任何科学依据，但句句属实。
 
+**在线体验：<https://wang-stares.github.io/mental-status-lab/>**
+
 一个恶趣味人格测试。12 道题，4 个维度，16 种人格，最后给你一份可以截图发出去的「诊断报告」。
 
 <img src="cover.png" alt="精神状态鉴定所" width="100%">
